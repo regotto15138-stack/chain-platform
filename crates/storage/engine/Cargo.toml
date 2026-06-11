@@ -1,0 +1,15 @@
+[package]
+name = "storage-engine"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+rocksdb = { workspace = true }
+serde = { workspace = true }
+bincode = { workspace = true }
+dashmap = { workspace = true }
+anyhow = { workspace = true }
+parking_lot = { workspace = true }
