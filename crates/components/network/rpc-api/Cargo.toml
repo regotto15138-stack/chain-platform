@@ -1,5 +1,5 @@
 [package]
-name = "network-rpc-api"
+name = "dnp-network-rpc-api"
 version = "0.1.0"
 edition = "2024"
 
